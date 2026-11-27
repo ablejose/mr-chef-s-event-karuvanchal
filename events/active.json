@@ -1,0 +1,57 @@
+{
+  "slug": "mr-chef-s-event-karuvanchal",
+  "name": "Mr Chef's Event",
+  "shortName": "Mr Chef's",
+  "descriptor": "Event Management",
+  "address": "Chanokund Rd, Karuvanchal, Oduvallithattu, Keralam 670581",
+  "city": "Karuvanchal",
+  "district": "Kannur",
+  "region": "Kerala",
+  "postalCode": "670581",
+  "geo": {
+    "lat": 12.134734499999999,
+    "lng": 75.4402458
+  },
+  "mapsLink": "https://maps.google.com/?cid=3152869317990481745",
+  "phone": "+91 96568 63210",
+  "whatsapp": "919656863210",
+  "instagram": "https://www.instagram.com/mrchefevent/",
+  "hours": "Open 24 hours · all days",
+  "opens": "00:00",
+  "closes": "23:59",
+  "rating": 5,
+  "reviewCount": 46,
+  "reviews": [
+    {
+      "name": "Raghul Reerag",
+      "rating": 5,
+      "quote": "We had an amazing experience with Mr Chef Events and Catering for our wedding reception. The food was absolutely delicious, with every dish prepared to perfection. You could really taste the quality in the ingredients, and everything was fresh, flavorful, and well-presented."
+    },
+    {
+      "name": "JEFRY BABU ANIYARA",
+      "rating": 5,
+      "quote": "I’m writing this review purely out of gratitude, even though it was never requested✨ A heartfelt thank you to Manu and his team for an exceptional culinary experience 🍽️🔥 The quality of the food and the level of service were truly outstanding."
+    },
+    {
+      "name": "Peeli Peeli",
+      "rating": 5,
+      "quote": "“I recently used this catering service and had a great experience. The food was delicious, fresh, and loved by all the guests. The team was very professional, arrived on time, and handled everything smoothly. The presentation was neat and hygienic. Overall, excellent service and good value for money. Highly recommended for any occasion."
+    },
+    {
+      "name": "santhosh sebastian",
+      "rating": 5,
+      "quote": "Outstanding Catering Experience! ⭐⭐⭐⭐⭐ I recently hired Mr.Chef’s services for my younger brother’s wedding, and I cannot say enough good things about them! From start to finish, the entire experience was seamless and enjoyable. The team was incredibly professional and attentive during our initial consultation."
+    },
+    {
+      "name": "Jince Joseph",
+      "rating": 5,
+      "quote": "I am very happy with their intervention. They made our beautiful moments even better, they are really outgoing, their food and the way they welcome people is commendable. May the works ahead be even more spectacular. all the best team Mr. Chef"
+    }
+  ],
+  "gallery": [
+    "gallery/d01.webp",
+    "gallery/d02.webp",
+    "gallery/d03.webp"
+  ],
+  "url": "https://mr-chef-s-event-karuvanchal.vercel.app"
+}
